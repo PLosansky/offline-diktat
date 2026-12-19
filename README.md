@@ -1,3 +1,9 @@
+# Eingestellt / Discontinued 
+
+Diese App wurde eingestellt. Inzwischen läuft die App Handy oder Openwisper besser oder mindestens genauso gut. Hat daher keinen Grund, eine eigene zu entwickeln. 
+https://handy.computer/ 
+https://openwhispr.com/de
+
 # Offline-Diktat
 
 Windows-Anwendung von Losansky.IT für lokale, CPU-basierte Spracherkennung.
